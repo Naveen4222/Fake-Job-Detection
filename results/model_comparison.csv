@@ -1,0 +1,5 @@
+Algorithm,Accuracy,Precision,Recall,F1 Score,Training Time (sec)
+Logistic Regression,0.9787,0.7343,0.8786,0.8,0.26
+Naive Bayes,0.9609,0.7089,0.3237,0.4444,0.02
+Decision Tree,0.9597,0.5721,0.6647,0.615,7.23
+Random Forest,0.9818,0.9426,0.6647,0.7797,11.46
